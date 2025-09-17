@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Countdown Timer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="timer-page">
+    <div class="hexagon">
+      <svg width="260" height="260" viewBox="0 0 260 260">
+        <polygon points="130,10 250,65 250,195 130,250 10,195 10,65" class="hex-bg"></polygon>
+        <polygon points="130,10 250,65 250,195 130,250 10,195 10,65" class="hex-progress" id="hex"></polygon>
+      </svg>
+    </div>
+    <div class="time-display" id="time">0:00</div>
+    <button class="back-btn" onclick="window.location.href='index.html'">← Back</button>
+  </div>
+
+  <!-- Popup -->
+  <div class="done-popup" id="done-popup">
+    <div class="popup-card">
+      <h2>⏰ Time’s Up!</h2>
+      <p>Your timer has completed successfully.</p>
+      <button id="popup-close">OK</button>
+    </div>
+  </div>
+
+  <!-- Alarm -->
+  <audio id="alarm-sound" preload="auto">
+    <source src="https://actions.google.com/sounds/v1/alarms/digital_watch_alarm_long.ogg" type="audio/ogg" />
+    <source src="https://actions.google.com/sounds/v1/alarms/digital_watch_alarm_long.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="timer.js"></script>
+</body>
+</html>
